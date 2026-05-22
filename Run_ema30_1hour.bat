@@ -1,0 +1,6 @@
+@echo off
+echo Starting ema30_1hour Scanner...
+REM Updated to use shared EMA utility (ema_utils)
+echo Running with Python 3.13 for stability.
+py -3.13 "d:\ema200-1min-main\ema30_1hour.py"
+pause
